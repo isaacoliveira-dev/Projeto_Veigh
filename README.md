@@ -1,31 +1,58 @@
+<div align="center">
+
 # 🎵 Projeto Veigh
 
-Projeto pessoal desenvolvido em **Python**, inspirado na música **“Tendenciosa”, do Veigh**.
+**Um exercício de programação inspirado em “Tendenciosa”**
 
-A ideia foi aproveitar uma referência musical de que gosto para praticar programação e transformar um interesse pessoal em um exercício de desenvolvimento.
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Projeto-Pessoal-8A2BE2?style=for-the-badge" />
 
-## 🎯 Objetivos
+</div>
 
-- Praticar Python.
-- Aplicar os conceitos estudados.
-- Ganhar familiaridade com a organização de arquivos e pastas.
-- Exercitar o uso do Git e do GitHub para versionamento.
+---
 
-## 🛠️ Tecnologia utilizada
+## 💡 A ideia
 
-- **Python**
+Este projeto nasceu da vontade de unir música e tecnologia. Inspirado na faixa **“Tendenciosa”, do Veigh**, usei uma referência musical que gosto como ponto de partida para praticar Python.
 
-## 📖 Sobre o desenvolvimento
+Mais do que o resultado, a proposta foi aprender fazendo e transformar uma ideia pessoal em código.
 
-Durante a criação do projeto, também pratiquei a organização dos arquivos e o processo de publicar o código no GitHub. Enfrentei dificuldades nessa etapa, especialmente com pastas e envio dos arquivos, mas isso fez parte do aprendizado.
+## 🎯 O que pratiquei
+
+- Fundamentos da linguagem Python.
+- Organização de arquivos.
+- Construção de um pequeno projeto.
+- Versionamento e publicação com Git e GitHub.
+
+## 🛠️ Tecnologia
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+## ▶️ Como executar
+
+1. Instale o [Python 3](https://www.python.org/downloads/).
+2. Clone o repositório:
+
+```bash
+git clone https://github.com/isaacoliveirapizo89-bot/Projeto_Veigh.git
+```
+
+3. Entre na pasta e execute:
+
+```bash
+python Projeto_Veigh.py
+```
 
 ## 🚀 Próximos passos
 
-Conforme avançar nos estudos, pretendo revisar o código, documentar melhor seu funcionamento e avaliar novas funcionalidades.
+- Revisar e aprimorar o código.
+- Explicar melhor cada parte da implementação.
+- Explorar novas funcionalidades conforme avançar nos estudos.
+
+## 📌 Status
+
+<img src="https://img.shields.io/badge/Status-Em%20aprendizado-blue?style=flat-square" />
 
 ## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo**  
-Estudante do Ensino Médio e do curso técnico em Desenvolvimento de Sistemas.
-
-*Projeto de estudo desenvolvido para praticar programação.*
+**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
