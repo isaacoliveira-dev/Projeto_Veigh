@@ -34,7 +34,7 @@ Mais do que o resultado, a proposta foi aprender fazendo e transformar uma ideia
 2. Clone o repositório:
 
 ```bash
-git clone https://github.com/isaacoliveirapizo89-bot/Projeto_Veigh.git
+git clone https://github.com/isaacoliveira-dev/Projeto_Veigh.git
 ```
 
 3. Entre na pasta e execute:
